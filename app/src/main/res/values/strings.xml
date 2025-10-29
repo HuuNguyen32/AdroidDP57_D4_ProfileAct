@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AndroidDevProTH2</string>
+    <string name="setting">Cài đặt</string>
+    <string name="edit_profile">Chỉnh Sửa Tài Khoản</string>
+    <string name="notification">Thông báo</string>
+    <string name="address">Địa chỉ giao hàng</string>
+    <string name="change_password">Đổi mật khẩu</string>
+</resources>
